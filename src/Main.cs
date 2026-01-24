@@ -11,7 +11,7 @@ using System.Text;
 
 namespace ChatRelay;
 
-[PluginMetadata(Id = "ChatRelay", Version = "1.0.0", Name = "ChatRelay", Author = "verneri", Description = "Chatlogging to discord")]
+[PluginMetadata(Id = "ChatRelay", Version = "1.0.1", Name = "ChatRelay", Author = "verneri", Description = "Chatlogging to discord")]
 public partial class ChatRelay(ISwiftlyCore core) : BasePlugin(core) {
 
     private PluginConfig _config = null!;
